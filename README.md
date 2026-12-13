@@ -1,6 +1,6 @@
 # Hi, I'm Joshua Godinho 👋
 
-**Software Engineer** building observability and cloud backend systems. Based in Fremont, California.
+**Software Engineer** building observability and cloud backend systems. Based in Mountain View, California.
 
 I'm a Backend Engineer on the Observability team at **Crusoe**, where I design and scale high-throughput telemetry systems for metrics, logs, tracing and alerting across distributed cloud environments. My focus is performance engineering, data pipeline reliability, and Go platform abstractions.
 
