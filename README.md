@@ -2,7 +2,7 @@
 
 **Software Engineer** building observability and cloud backend systems. Based in Mountain View, California.
 
-I'm a Backend Engineer on the Observability team at **Crusoe**, where I design and scale high-throughput telemetry systems for metrics, logs, tracing and alerting across distributed cloud environments. My focus is performance engineering, data pipeline reliability, and Go platform abstractions.
+I'm Joshua, a Software Engineer at **Crusoe**. I work on the systems that keep large GPU fleets observable, helping customers see the health of their infrastructure and get alerted before small problems become big ones. I build with AI agents as much as I build with Go, hopping on the trend of AI native workflows, and teaching my agents to do the boring parts so I can spend my time on the interesting ones.
 
 Before Crusoe, I built AWS backends and CI/CD pipelines for an IoT dashboard at **Instahub**, and .NET claims features for Allstate at **Accenture**. I hold an M.S. in Computer Science from **Santa Clara University**.
 
