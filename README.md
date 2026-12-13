@@ -29,11 +29,11 @@ When I'm not coding, I'm usually playing soccer ⚽
 
 | Project | What it is | Stack |
 |---|---|---|
-| [AI-Powered Microservice Architecture](https://github.com/JoshuaGodinho/AI-Powered-Microservice-Architecture) | E-commerce platform with semantic search and a RAG product chatbot | .NET Aspire, PostgreSQL, Redis, RabbitMQ, GenAI |
-| [Stock Market Real-Time News](https://github.com/JoshuaGodinho/Stock-Market-News-Reporting-System) | Interest-based pub/sub news delivery on AWS | Java, Spring Boot, React, MongoDB, AWS |
-| [Smart Home Automation System](https://github.com/JoshuaGodinho/Design-Patterns) | Smart home controller built on 18 design patterns | Java, OOP |
-| [Real-Time Chat App](https://github.com/JoshuaGodinho/ChatApp) | Room-based live chat | Node.js, Express, Socket.io |
-| [Blockchain Wallet & Transactions](https://github.com/JoshuaGodinho/blockChain) | Wallets, signed transactions and double-spend checks | Java, cryptography |
+| [CartIQ](https://github.com/JoshuaGodinho/AI-Powered-Microservice-Architecture) | E-commerce platform with semantic search and a RAG product chatbot | .NET Aspire, PostgreSQL, Redis, RabbitMQ, GenAI |
+| [VelocityFeed](https://github.com/JoshuaGodinho/Stock-Market-News-Reporting-System) | Interest-based pub/sub news delivery on AWS | Java, Spring Boot, React, MongoDB, AWS |
+| [HomeHive](https://github.com/JoshuaGodinho/Design-Patterns) | Smart home controller built on 18 design patterns | Java, OOP |
+| [PulseChat](https://github.com/JoshuaGodinho/ChatApp) | Room-based live chat | Node.js, Express, Socket.io |
+| [ChainVault](https://github.com/JoshuaGodinho/blockChain) | Wallets, signed transactions and double-spend checks | Java, cryptography |
 | [LeetCode Challenges](https://github.com/JoshuaGodinho/LeetCode) | 170+ data structures and algorithms solutions | Java |
 
 ### 📫 Connect
