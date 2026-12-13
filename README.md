@@ -14,10 +14,10 @@ When I'm not coding, I'm usually playing soccer ⚽
 
 | Area | Tools |
 |---|---|
-| **Languages** | Go, Java, Python, C#, C |
-| **Backend** | Node.js, Express, Spring Boot, .NET, ASP.NET |
-| **Cloud & DevOps** | AWS, GCP, Kubernetes, Docker, Terraform |
-| **Data** | Time-series databases, PostgreSQL, MySQL, MongoDB |
+| **Languages** | Go, Python, Java, C#, JavaScript/TypeScript, SQL, Bash |
+| **Infrastructure & Cloud** | Kubernetes, Helm, Docker, Linux, AWS, GCP, GitLab, CI/CD, Azure DevOps |
+| **Observability** | Prometheus, Time-Series Databases, Grafana, Alerting & Monitoring Pipelines |
+| **Frameworks & Data** | Node.js, .NET Core/ASP.NET, React, Angular, Redis, RabbitMQ, PostgreSQL, MongoDB, LLMs/RAG |
 
 ### 💼 Experience
 
