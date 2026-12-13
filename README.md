@@ -1,18 +1,41 @@
-<h1 align="left">Hi 👋, I'm Joshua Godinho</h1>
-<h3 align="left">Software Developer</h3>
+# Hi, I'm Joshua Godinho 👋
 
-I have work experience specializing in Backend, Frontend and Cloud Computing. 🔭 I’m currently working as Software Engineer Intern at Instahub, where I am implementing API gateways and backend Lambda functions, managing AWS-hosted data pipelines, and network architecture on AWS Cloud.
+Software Engineer building observability and cloud backend systems. Based in Mountain View, California.
 
-* 🌍  I'm based in California, United States
-* 🖥️  See my portfolio at https://joshuagodinho.github.io/
-* ✉️  You can contact me at [@joshuajgodinho@gmail.com](mailto:contact@joshuajgodinho@gmail.com)
-* ⚡  I am a footballer ⚽️
+I work on the systems that keep large GPU fleets observable, helping customers see the health of their infrastructure and get alerted before small problems become big ones. I build with AI agents as much as I build with Go, hopping on the trend of AI native workflows, and teaching my agents to do the boring parts so I can spend my time on the interesting ones.
 
+Before Crusoe I was at Accenture and Instahub, and I did my master's in Computer Science at Santa Clara University.
 
-<h3 align="left">Connect with me:</h3>
-<p align="left">
-<a href="https://linkedin.com/in/joshuagodinho" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="joshuagodinho" height="30" width="40" /></a>
-<a href="https://instagram.com/joshuaaa.xx" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/instagram.svg" alt="joshuaaa.xx" height="30" width="40" /></a>
-<a href="https://www.leetcode.com/joshuagodinho2010" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/leet-code.svg" alt="joshuagodinho2010" height="30" width="40" /></a>
-</p>
+When I'm not coding, I'm usually playing soccer ⚽
 
+---
+
+### 🛠️ Tech stack
+
+| Area | Tools |
+|---|---|
+| **Languages** | Go, Python, Java, C#, JavaScript/TypeScript, SQL, Bash |
+| **Infrastructure & Cloud** | Kubernetes, Helm, Docker, Linux, AWS, GCP, GitLab, CI/CD, Azure DevOps |
+| **Observability** | Prometheus, Time-Series Databases, Grafana, Alerting & Monitoring Pipelines |
+| **Frameworks & Data** | Node.js, .NET Core/ASP.NET, React, Angular, Redis, RabbitMQ, PostgreSQL, MongoDB, LLMs/RAG |
+
+### 💼 Experience
+
+- **Crusoe**, Software Engineer, Observability (Jul 2025 – present)
+- **Instahub**, Software Engineer Intern (Jul 2024 – Sep 2024)
+- **Accenture**, Associate Software Engineer (Nov 2022 – Jul 2023)
+
+### 🚀 Featured projects
+
+| Project | What it is | Stack |
+|---|---|---|
+| [CartIQ](https://github.com/JoshuaGodinho/AI-Powered-Microservice-Architecture) | E-commerce platform with semantic search and a RAG product chatbot | .NET Aspire, PostgreSQL, Redis, RabbitMQ, GenAI |
+| [VelocityFeed](https://github.com/JoshuaGodinho/Stock-Market-News-Reporting-System) | Interest-based pub/sub news delivery on AWS | Java, Spring Boot, React, MongoDB, AWS |
+| [HomeHive](https://github.com/JoshuaGodinho/Design-Patterns) | Smart home controller built on 18 design patterns | Java, OOP |
+| [PulseChat](https://github.com/JoshuaGodinho/ChatApp) | Room-based live chat | Node.js, Express, Socket.io |
+| [ChainVault](https://github.com/JoshuaGodinho/blockChain) | Wallets, signed transactions and double-spend checks | Java, cryptography |
+| [LeetCode Challenges](https://github.com/JoshuaGodinho/LeetCode) | 170+ data structures and algorithms solutions | Java |
+
+### 📫 Connect
+
+[Portfolio](https://joshuagodinho.github.io/) · [LinkedIn](https://www.linkedin.com/in/joshua-godinho-4369991bb/) · [LeetCode](https://leetcode.com/joshuagodinho2010/) · [Email](mailto:jgodinhojoshua@gmail.com)
